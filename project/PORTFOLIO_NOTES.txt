@@ -1,0 +1,80 @@
+PORTFOLIO ENHANCEMENT NOTES
+===========================
+
+WHAT WAS DONE:
+--------------
+
+1. COLOR SCHEME - Dark, Elegant & Professional
+   - Background: Deep navy/dark blue (#0a0e27, #050816)
+   - Primary: Cyan/bright blue (#00d9ff) with glowing effects
+   - Accent: Pink/rose (#ff6b9d) for highlights
+   - Cards: Dark slate (#1a1f3a) with subtle borders
+   - Creates a modern, tech-focused aesthetic without being too bright
+
+2. PROFILE PICTURE SECTION - Made You Stand Out!
+   - Large 350px circular profile image in hero section
+   - Animated rotating border with gradient colors
+   - Glowing effects and floating tech icons around the photo
+   - Hover effect with 3D rotation
+   - Replace "/api/placeholder/400/400" with your actual photo path
+
+3. FULL-WIDTH VIDEO SECTION
+   - New dedicated section after "About"
+   - Full-width responsive video container
+   - 16:9 aspect ratio maintained
+   - Cyan border highlights for emphasis
+   - Replace the YouTube embed URL with your actual video
+
+4. IMPROVED GALLERY
+   - Auto-scrolling horizontal gallery
+   - Duplicated images for infinite scroll effect
+   - Better spacing and hover effects
+   - Glowing borders on hover
+
+5. ENHANCED VISUAL EFFECTS
+   - Glowing shadows on interactive elements
+   - Smooth animations and transitions
+   - Gradient text effects
+   - Pulsing animations on current timeline marker
+   - Skill bars with glowing progress indicators
+
+6. RESPONSIVE DESIGN
+   - Mobile-friendly navigation
+   - Adapts to all screen sizes
+   - Touch-friendly on mobile devices
+
+TO CUSTOMIZE:
+-------------
+
+1. Add Your Photo:
+   In public/index.html, line with:
+   <img src="/api/placeholder/400/400" alt="Lerato Mahume" class="main-photo">
+
+   Replace with:
+   <img src="/your-photo.jpg" alt="Lerato Mahume" class="main-photo">
+
+   Then add your photo to the /public folder
+
+2. Add Your Video:
+   In public/index.html, find:
+   <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" ...>
+
+   Replace with your YouTube video embed URL or other video source
+
+3. Update Image Paths:
+   Make sure all your gallery images are in the /public folder
+   Or update the paths in the gallery section
+
+HOW TO USE:
+-----------
+1. The site will automatically redirect to /index.html
+2. All files are in the /public folder
+3. Your images should go in /public folder too
+4. The site uses pure HTML/CSS/JavaScript (no React components needed)
+
+STRUCTURE:
+----------
+- public/index.html - Main HTML file
+- public/styles.css - All styling with dark theme
+- public/script.js - All JavaScript functionality
+- public/[your-images] - Your photos and gallery images
